@@ -6,6 +6,7 @@ Was fed up from the gemini ratelimit ragebaits.
 
 No cloud APIs. No background agents. No autonomous edits.
 
+![DEMO](./nc_demo.gif)
 ---
 
 ## Installation
